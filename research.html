@@ -42,7 +42,7 @@
                 <h3>Torsion-Space Deep Learning for Classification of Tau Filament Structures in Neurodegenerative Diseases</h3>
                 <p class="meta">2026 &middot; Working manuscript</p>
                 <p>An exploratory investigation of hierarchical structural organization in protein backbone torsion space using geometric deep learning. The study examines how the periodic geometry and sequential organization of backbone dihedral angles contribute to classification of Alzheimer&rsquo;s disease and chronic traumatic encephalopathy tau filament structures.</p>
-                <p id="manuscript-link" hidden><a href="torsion-space-deep-learning.pdf">Manuscript (PDF)</a></p>
+                <p><a href="torsionspacedeeplearning.docx.pdf">Manuscript (PDF)</a></p>
             </article>
         </section>
         <section>
@@ -50,14 +50,5 @@
             <p class="empty">Exploratory experiments, theoretical ideas, and computational demonstrations.</p>
         </section>
     </main>
-    <script>
-        fetch('torsion-space-deep-learning.pdf', {method: 'HEAD', cache: 'no-cache'})
-            .then(response => {
-                if (response.ok && (response.headers.get('content-type') || '').includes('application/pdf')) {
-                    document.getElementById('manuscript-link').hidden = false;
-                }
-            })
-            .catch(() => {});
-    </script>
 </body>
 </html>
