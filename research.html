@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research | Bryce Counts</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+        body {
+            background-color: #999966;
+            font-family: Verdana, sans-serif;
+            color: #000000;
+            margin: 0;
+            padding: 10px;
+        }
+        .content { max-width: 800px; margin: 0 auto; padding: 20px; }
+        h1 { text-align: center; }
+        nav { text-align: center; margin: 0 0 24px; }
+        section { border-top: 1px solid #666644; margin-top: 28px; padding-top: 6px; }
+        h2 { font-size: 1.25em; }
+        h3 { font-size: 1em; line-height: 1.5; margin-bottom: 6px; }
+        p { line-height: 1.55; }
+        .meta { font-size: 0.85em; margin: 0 0 8px; }
+        .empty { font-size: 0.9em; font-style: italic; }
+    </style>
+</head>
+<body>
+    <main class="content">
+        <h1>Research</h1>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a> &nbsp; | &nbsp;
+            <strong aria-current="page">Research</strong> &nbsp; | &nbsp;
+            <a href="https://github.com/brycecounts">GitHub</a>
+        </nav>
+        <section>
+            <h2>Published Research</h2>
+            <p class="empty">Peer-reviewed publications will be listed here.</p>
+        </section>
+        <section>
+            <h2>Working Papers</h2>
+            <article>
+                <h3>Torsion-Space Deep Learning for Classification of Tau Filament Structures in Neurodegenerative Diseases</h3>
+                <p class="meta">2026 &middot; Working manuscript (not peer reviewed)</p>
+                <p>An exploratory investigation of hierarchical structural organization in protein backbone torsion space using geometric deep learning. The study examines how the periodic geometry and sequential organization of backbone dihedral angles contribute to classification of Alzheimer&rsquo;s disease and chronic traumatic encephalopathy tau filament structures.</p>
+                <p id="manuscript-link" hidden><a href="torsion-space-deep-learning.pdf">Manuscript (PDF)</a></p>
+            </article>
+        </section>
+        <section>
+            <h2>Experimental Ideas</h2>
+            <p class="empty">Exploratory experiments, theoretical ideas, and computational demonstrations.</p>
+        </section>
+    </main>
+    <script>
+        fetch('torsion-space-deep-learning.pdf', {method: 'HEAD', cache: 'no-cache'})
+            .then(response => {
+                if (response.ok && (response.headers.get('content-type') || '').includes('application/pdf')) {
+                    document.getElementById('manuscript-link').hidden = false;
+                }
+            })
+            .catch(() => {});
+    </script>
+</body>
+</html>
